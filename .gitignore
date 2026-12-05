@@ -1,0 +1,5 @@
+build*/
+.geode/
+.cpm-cache/
+*.geode
+*.so

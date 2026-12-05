@@ -1,0 +1,9 @@
+{
+  "geode": "6.0.0",
+  "gd": {"android": "2.2091"},
+  "id": "decostudio.adaptive",
+  "name": "Deco Studio",
+  "version": "v0.1.0",
+  "developer": "Deco Studio",
+  "description": "Local example-based adaptive decoration prototype. Check, Save, Decor, Apply."
+}
