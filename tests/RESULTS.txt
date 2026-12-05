@@ -1,0 +1,4 @@
+PASS: parsing, stats, database roundtrip, corruption rejection, static palette, safe properties, matching, slope rotation/scale, selection, deduplication, flip, empty data
+PASS: parsing, stats, database roundtrip, corruption rejection, static palette, safe properties, matching, slope rotation/scale, selection, deduplication, flip, empty data
+
+Android / Geode build: NOT RUN (SDK, NDK and CLI absent; network DNS unavailable).
